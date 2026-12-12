@@ -1,0 +1,6 @@
+.qa/
+review/
+test-results/
+playwright-report/
+*.log
+.env*
